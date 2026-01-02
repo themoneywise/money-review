@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Money Wise – Year-End Money Review 2025</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    :root {
+      --navy: #0b1f3b;
+      --blue: #1473e6;
+      --green: #00a676;
+      --bg: #020617;
+      --card: #0b1220;
+      --border: #1f2937;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #fbbf24;
+      --danger: #ef4444;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0b1f3b 0, #020617 45%, #020617 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 24px 12px 40px;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 1100px;
+      background: #020617;
+      border-radius: 24px;
+      padding: 20px;
+      border: 1px solid #1f2937;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.5);
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .logo-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px 4px 6px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.15);
+      border: 1px solid rgba(45, 212, 191, 0.4);
+    }
+
+    .logo-mark {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: conic-gradient(from 210deg, #22c55e, #22d3ee, #4f46e5, #22c55e);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: #020617;
+    }
+
+    .logo-text {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #a5f3fc;
+      font-weight: 600;
+    }
+
+    .header-main {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .header-title {
+      font-size: 18px;
+      font-weight: 650;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+
+    .header-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .header-right {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      align-items: flex-end;
+      min-width: 170px;
+    }
+
+    .pill {
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #4b5563;
+      background: #020617;
+      color: var(--muted);
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin: 10px 0 14px;
+      background: #020617;
+      border-radius: 999px;
+      padding: 4px;
+      border: 1px solid #1f2937;
+    }
+
+    .tab-btn {
+      flex: 1;
+      min-width: 110px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 8px;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn span.icon {
+      font-size: 13px;
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
+      color: #020617;
+      font-weight: 600;
+      box-shadow: 0 8px 18px rgba(34, 197, 94, 0.6);
+    }
+
+    .tab-btn:not(.active):hover {
+      background: #0b1220;
+      color: #e5e7eb;
+    }
+
+    /* Generic layout */
+    .tab-panel {
+      display: none;
+      background: #020617;
+      border-radius: 16px;
+      border: 1px solid #1f2937;
+      padding: 12px;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .panel-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .panel-title-wrap {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .panel-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .panel-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      border: 1px solid #4b5563;
+      background: #020617;
+      color: var(--muted);
+    }
+
+    .dot-green,
+    .dot-blue {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+    }
+
+    .dot-green {
+      background: #22c55e;
+    }
+
+    .dot-blue {
+      background: #38bdf8;
+    }
+
+    .grid {
+      display: grid;
+      gap: 10px;
+    }
+
+    @media (min-width: 880px) {
+      .grid-2 {
+        grid-template-columns: 1.1fr 0.9fr;
+      }
+      .grid-2-even {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .card {
+      background: #020617;
+      border-radius: 14px;
+      border: 1px solid #1f2937;
+      padding: 10px;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .card-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .card-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .badge {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-radius: 999px;
+      padding: 2px 7px;
+      border: 1px solid #4b5563;
+      color: var(--muted);
+    }
+
+    .progress-shell {
+      width: 100%;
+      height: 9px;
+      border-radius: 999px;
+      background: #020617;
+      border: 1px solid #1f2937;
+      overflow: hidden;
+      margin-top: 6px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #22c55e, #4ade80, #22d3ee);
+      transition: width 0.22s ease-out;
+    }
+
+    .stat-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .stat-row span.value {
+      color: #e5e7eb;
+      font-weight: 600;
+    }
+
+    .divider {
+      height: 1px;
+      background: #111827;
+      margin: 8px 0;
+    }
+
+    /* Form / table */
+    label {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 7px 8px;
+      border-radius: 8px;
+      border: 1px solid #1f2937;
+      background: #020617;
+      color: #e5e7eb;
+      font-size: 12px;
+      outline: none;
+    }
+
+    input::placeholder {
+      color: #6b7280;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: #38bdf8;
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.5);
+    }
+
+    .row {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    @media (min-width: 720px) {
+      .row-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .row-4 {
+        grid-template-columns: 1.4fr 0.7fr 0.7fr 0.9fr;
+      }
+    }
+
+    .btn {
+      border-radius: 999px;
+      border: none;
+      padding: 7px 12px;
+      font-size: 11px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
+      color: #020617;
+      font-weight: 600;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid #4b5563;
+      color: #e5e7eb;
+    }
+
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.8);
+      color: #fecaca;
+    }
+
+    .btn-sm {
+      padding: 4px 8px;
+      font-size: 10px;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.8);
+      filter: brightness(1.05);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+
+    th,
+    td {
+      padding: 6px 6px;
+      border-bottom: 1px solid #111827;
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    th {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      background: #020617;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #020617;
+    }
+
+    tbody tr:hover {
+      background: #0b1220;
+    }
+
+    .scroll {
+      max-height: 220px;
+      overflow-y: auto;
+      border-radius: 10px;
+      border: 1px solid #111827;
+      margin-top: 4px;
+    }
+
+    .text-muted {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .text-right {
+      text-align: right;
+    }
+
+    .pill-mini {
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 999px;
+      border: 1px solid #4b5563;
+      color: var(--muted);
+      display: inline-block;
+      margin-right: 4px;
+      margin-top: 2px;
+    }
+
+    .kpi {
+      display: inline-flex;
+      flex-direction: column;
+      padding: 6px 9px;
+      border-radius: 10px;
+      border: 1px solid #1f2937;
+      min-width: 95px;
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    .kpi .value {
+      font-size: 13px;
+      font-weight: 600;
+      color: #e5e7eb;
+    }
+
+    .kpi .label {
+      margin-top: 1px;
+    }
+
+    .goal-status {
+      font-size: 12px;
+      margin-top: 4px;
+    }
+
+    .goal-ok {
+      color: #bbf7d0;
+    }
+
+    .goal-warn {
+      color: #fed7aa;
+    }
+
+    .goal-done {
+      color: #bef264;
+    }
+
+    /* Checklist */
+    .check-cat {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #6b7280;
+      margin: 6px 0 2px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .check-item:hover {
+      background: #0b1220;
+    }
+
+    .check-item.completed {
+      opacity: 0.6;
+      background: #020617;
+    }
+
+    .check-title {
+      font-size: 12px;
+    }
+
+    .check-cat-small {
+      font-size: 10px;
+      color: #6b7280;
+    }
+
+    .check-title.strike {
+      text-decoration: line-through;
+      color: #6b7280;
+    }
+
+    .checkbox {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      border: 1px solid #4b5563;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: #020617;
+    }
+
+    .checkbox.checked {
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
+      border-color: transparent;
+    }
+
+    .checkbox svg {
+      width: 11px;
+      height: 11px;
+      opacity: 0;
+    }
+
+    .checkbox.checked svg {
+      opacity: 1;
+    }
+
+    .mt-2 { margin-top: 6px; }
+    .mt-3 { margin-top: 8px; }
+    .gap-8 { gap: 8px; }
+    .flex { display: flex; }
+    .flex-wrap { flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- HEADER -->
+    <div class="header">
+      <div class="logo-pill">
+        <div class="logo-mark">MW</div>
+        <div class="logo-text">The Money Wise</div>
+      </div>
+      <div class="header-main">
+        <div class="header-title">Year-End Money Review</div>
+        <div class="header-sub">One place to close out 2025 and map your 2026 money goals.</div>
+      </div>
+      <div class="header-right">
+        <div class="pill">Year-end 2025 → 2026 plan</div>
+        <div class="pill">Tip: Work through tabs left to right.</div>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="checklist">
+        <span class="icon">📋</span><span>Checklist</span>
+      </button>
+      <button class="tab-btn" data-tab="debt">
+        <span class="icon">💳</span><span>Debt Tracker</span>
+      </button>
+      <button class="tab-btn" data-tab="budget">
+        <span class="icon">📊</span><span>Budget Review</span>
+      </button>
+      <button class="tab-btn" data-tab="subs">
+        <span class="icon">📱</span><span>Subscriptions</span>
+      </button>
+      <button class="tab-btn" data-tab="goals">
+        <span class="icon">🎯</span><span>2026 Goals</span>
+      </button>
+    </div>
+
+    <!-- CHECKLIST TAB -->
+    <div class="tab-panel active" id="panel-checklist">
+      <div class="panel-header">
+        <div class="panel-title-wrap">
+          <div class="panel-title">Year-End Checklist</div>
+          <div class="panel-sub">22 guided tasks across admin, debt, spending, savings, and planning.</div>
+        </div>
+        <div class="stat-pill">
+          <div class="dot-green"></div>
+          <span id="checklist-label">0 of 22 done</span>
+        </div>
+      </div>
+
+      <div class="grid grid-2-even">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Action list</div>
+              <div class="card-sub">Tap to mark tasks complete.</div>
+            </div>
+          </div>
+          <div class="progress-shell">
+            <div class="progress-fill" id="checklist-bar"></div>
+          </div>
+          <div class="stat-row">
+            <span><span class="value" id="checklist-percent">0%</span> done</span>
+          </div>
+          <div class="divider"></div>
+          <div id="checklist-container"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">How to use this tab</div>
+              <div class="card-sub">Use this as your master checklist for the full review.</div>
+            </div>
+            <span class="badge">Workflow</span>
+          </div>
+          <ul class="text-muted" style="font-size:12px;line-height:1.5;margin-left:16px;">
+            <li>Start here to see everything on your plate.</li>
+            <li>Mark items complete as you work through the other tabs.</li>
+            <li>Use it live with clients as a structured year-end conversation.</li>
+          </ul>
+          <div class="divider"></div>
+          <div class="text-muted" style="font-size:11px;">
+            Categories:
+            <span class="pill-mini">Admin & housekeeping</span>
+            <span class="pill-mini">Debt & credit</span>
+            <span class="pill-mini">Spending & subscriptions</span>
+            <span class="pill-mini">Savings & goals</span>
+            <span class="pill-mini">Planning & strategy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DEBT TAB -->
+    <div class="tab-panel" id="panel-debt">
+      <div class="panel-header">
+        <div class="panel-title-wrap">
+          <div class="panel-title">Debt Avalanche Tracker</div>
+          <div class="panel-sub">List your debts, auto-sort by rate, and highlight your #1 payoff target.</div>
+        </div>
+        <div class="stat-pill">
+          <div class="dot-blue"></div><span>Highest interest first</span>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Add a debt</div>
+              <div class="card-sub">Cards, loans, lines of credit.</div>
+            </div>
+          </div>
+          <div class="row row-3">
+            <div>
+              <label for="debt-name">Debt name</label>
+              <input id="debt-name" type="text" placeholder="e.g. Visa, Car loan">
+            </div>
+            <div>
+              <label for="debt-balance">Balance ($)</label>
+              <input id="debt-balance" type="number" min="0" step="0.01">
+            </div>
+            <div>
+              <label for="debt-rate">Interest (%)</label>
+              <input id="debt-rate" type="number" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="row row-3">
+            <div>
+              <label for="debt-min">Minimum payment ($)</label>
+              <input id="debt-min" type="number" min="0" step="0.01">
+            </div>
+            <div style="align-self:flex-end;">
+              <button class="btn btn-primary" id="add-debt">+ Add debt</button>
+            </div>
+          </div>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Debt</th>
+                  <th class="text-right">Balance</th>
+                  <th class="text-right">Rate</th>
+                  <th class="text-right">Min</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="debt-rows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Debt snapshot</div>
+              <div class="card-sub">Totals and avalanche priority.</div>
+            </div>
+            <span class="badge">Summary</span>
+          </div>
+
+          <div class="flex flex-wrap gap-8">
+            <div class="kpi">
+              <span class="value" id="debt-total">$0</span>
+              <span class="label">Total debt</span>
+            </div>
+            <div class="kpi">
+              <span class="value" id="debt-avg">0%</span>
+              <span class="label">Weighted rate</span>
+            </div>
+            <div class="kpi">
+              <span class="value" id="debt-min-total">$0</span>
+              <span class="label">Total minimums</span>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="card-sub" style="margin-bottom:4px;">Priority target (avalanche)</div>
+          <div id="debt-priority" class="text-muted" style="font-size:12px;">
+            Add at least one debt to see your priority payoff target.
+          </div>
+
+          <div class="divider"></div>
+          <div class="text-muted" style="font-size:11px;">
+            Method:
+            <span class="pill-mini">Pay all minimums</span>
+            <span class="pill-mini">Put every extra dollar on highest rate</span>
+            <span class="pill-mini">Roll payments down the list</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BUDGET TAB -->
+    <div class="tab-panel" id="panel-budget">
+      <div class="panel-header">
+        <div class="panel-title-wrap">
+          <div class="panel-title">2025 Budget Review</div>
+          <div class="panel-sub">See your income, spending, net, and savings rate for the year.</div>
+        </div>
+        <div class="stat-pill">
+          <div class="dot-green"></div><span id="budget-status">Status: awaiting numbers</span>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Income & expenses</div>
+              <div class="card-sub">Use rough totals or exact numbers.</div>
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="budget-income">Total 2025 income ($)</label>
+              <input id="budget-income" type="number" min="0" step="0.01" placeholder="All sources combined">
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="card-sub" style="margin-bottom:4px;">Major expense categories</div>
+          <div class="row">
+            <div><label for="cat-housing">Housing</label><input id="cat-housing" type="number" min="0" step="0.01"></div>
+            <div><label for="cat-transport">Transportation</label><input id="cat-transport" type="number" min="0" step="0.01"></div>
+            <div><label for="cat-food">Groceries & dining</label><input id="cat-food" type="number" min="0" step="0.01"></div>
+            <div><label for="cat-debt">Debt payments</label><input id="cat-debt" type="number" min="0" step="0.01"></div>
+            <div><label for="cat-subs">Subscriptions</label><input id="cat-subs" type="number" min="0" step="0.01"></div>
+            <div><label for="cat-fun">Fun & lifestyle</label><input id="cat-fun" type="number" min="0" step="0.01"></div>
+            <div><label for="cat-sinking">Sinking funds</label><input id="cat-sinking" type="number" min="0" step="0.01"></div>
+            <div><label for="cat-other">Other</label><input id="cat-other" type="number" min="0" step="0.01"></div>
+          </div>
+          <button class="btn btn-primary mt-2" id="budget-calc">Calculate summary</button>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Budget snapshot</div>
+              <div class="card-sub">Quick view of 2025.</div>
+            </div>
+            <span class="badge">Summary</span>
+          </div>
+
+          <div class="flex flex-wrap gap-8">
+            <div class="kpi">
+              <span class="value" id="b-income">$0</span>
+              <span class="label">Income</span>
+            </div>
+            <div class="kpi">
+              <span class="value" id="b-expenses">$0</span>
+              <span class="label">Expenses</span>
+            </div>
+            <div class="kpi">
+              <span class="value" id="b-net">$0</span>
+              <span class="label">Net</span>
+            </div>
+            <div class="kpi">
+              <span class="value" id="b-savings">0%</span>
+              <span class="label">Savings rate</span>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+          <div class="card-sub" style="margin-bottom:4px;">Visual net position</div>
+          <div class="progress-shell">
+            <div class="progress-fill" id="budget-bar"></div>
+          </div>
+          <div class="text-muted mt-2" id="budget-comment" style="font-size:11px;">
+            Enter your income and spending to see where 2025 landed.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SUBSCRIPTIONS TAB -->
+    <div class="tab-panel" id="panel-subs">
+      <div class="panel-header">
+        <div class="panel-title-wrap">
+          <div class="panel-title">Subscription Audit</div>
+          <div class="panel-sub">See what is quietly renewing and what it really costs.</div>
+        </div>
+        <div class="stat-pill">
+          <div class="dot-blue"></div><span id="subs-count">0 active subscriptions</span>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Add a subscription</div>
+              <div class="card-sub">Streaming, apps, tools, memberships, etc.</div>
+            </div>
+          </div>
+          <div class="row row-4">
+            <div>
+              <label for="sub-name">Name</label>
+              <input id="sub-name" type="text" placeholder="e.g. Netflix, Canva Pro">
+            </div>
+            <div>
+              <label for="sub-cost">Cost</label>
+              <input id="sub-cost" type="number" min="0" step="0.01">
+            </div>
+            <div>
+              <label for="sub-freq">Frequency</label>
+              <select id="sub-freq">
+                <option value="monthly">Monthly</option>
+                <option value="yearly">Yearly</option>
+              </select>
+            </div>
+            <div>
+              <label for="sub-date">Renewal date</label>
+              <input id="sub-date" type="date">
+            </div>
+          </div>
+          <button class="btn btn-primary mt-2" id="add-sub">+ Add subscription</button>
+
+          <div class="scroll mt-2">
+            <table>
+              <thead>
+                <tr>
+                  <th>Subscription</th>
+                  <th class="text-right">Cost</th>
+                  <th>Freq</th>
+                  <th>Renews</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="subs-rows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Subscription totals</div>
+              <div class="card-sub">Normalizes yearly to monthly for a clean view.</div>
+            </div>
+            <span class="badge">Awareness</span>
+          </div>
+          <div class="flex flex-wrap gap-8">
+            <div class="kpi">
+              <span class="value" id="subs-monthly">$0.00</span>
+              <span class="label">Monthly total</span>
+            </div>
+            <div class="kpi">
+              <span class="value" id="subs-annual">$0.00</span>
+              <span class="label">Annual total</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="text-muted" style="font-size:11px;">
+            Cancel with the provider first, then tap <span class="pill-mini">Cancel</span> here to keep your totals accurate.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GOALS TAB -->
+    <div class="tab-panel" id="panel-goals">
+      <div class="panel-header">
+        <div class="panel-title-wrap">
+          <div class="panel-title">2026 Money Goals</div>
+          <div class="panel-sub">Three core trackers: Emergency Fund, Debt Payoff, and Income Growth.</div>
+        </div>
+        <div class="stat-pill">
+          <div class="dot-green"></div><span>Update monthly amounts to see timelines</span>
+        </div>
+      </div>
+
+      <div class="grid">
+        <!-- Goal 1 -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Goal 1: Emergency Fund</div>
+              <div class="card-sub">Build your safety net.</div>
+            </div>
+            <span class="badge">Safety</span>
+          </div>
+          <div class="row row-3">
+            <div><label for="g1-target">Target ($)</label><input id="g1-target" type="number" min="0" step="0.01"></div>
+            <div><label for="g1-current">Current ($)</label><input id="g1-current" type="number" min="0" step="0.01"></div>
+            <div><label for="g1-monthly">Monthly ($)</label><input id="g1-monthly" type="number" min="0" step="0.01"></div>
+          </div>
+          <div class="progress-shell mt-2"><div class="progress-fill" id="g1-bar"></div></div>
+          <div class="stat-row">
+            <span>Progress: <span class="value" id="g1-percent">0%</span></span>
+            <span>Remaining: <span class="value" id="g1-rem">$0.00</span></span>
+            <span>Months: <span class="value" id="g1-months">–</span></span>
+          </div>
+          <div class="goal-status goal-warn" id="g1-status">
+            Enter your target, current, and monthly contribution to see your timeline.
+          </div>
+        </div>
+
+        <!-- Goal 2 -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Goal 2: Debt Payoff</div>
+              <div class="card-sub">Target a specific amount to eliminate.</div>
+            </div>
+            <span class="badge">Momentum</span>
+          </div>
+          <div class="row row-3">
+            <div><label for="g2-target">Target payoff ($)</label><input id="g2-target" type="number" min="0" step="0.01"></div>
+            <div><label for="g2-current">Already paid ($)</label><input id="g2-current" type="number" min="0" step="0.01"></div>
+            <div><label for="g2-monthly">Extra / month ($)</label><input id="g2-monthly" type="number" min="0" step="0.01"></div>
+          </div>
+          <div class="progress-shell mt-2"><div class="progress-fill" id="g2-bar"></div></div>
+          <div class="stat-row">
+            <span>Progress: <span class="value" id="g2-percent">0%</span></span>
+            <span>Remaining: <span class="value" id="g2-rem">$0.00</span></span>
+            <span>Months: <span class="value" id="g2-months">–</span></span>
+          </div>
+          <div class="goal-status goal-warn" id="g2-status">
+            Every extra payment moves this bar.
+          </div>
+        </div>
+
+        <!-- Goal 3 -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Goal 3: Income Growth</div>
+              <div class="card-sub">Side hustle, business, or raises.</div>
+            </div>
+            <span class="badge">Growth</span>
+          </div>
+          <div class="row row-3">
+            <div><label for="g3-target">Target extra ($)</label><input id="g3-target" type="number" min="0" step="0.01"></div>
+            <div><label for="g3-current">Earned so far ($)</label><input id="g3-current" type="number" min="0" step="0.01"></div>
+            <div><label for="g3-monthly">Expected / month ($)</label><input id="g3-monthly" type="number" min="0" step="0.01"></div>
+          </div>
+          <div class="progress-shell mt-2"><div class="progress-fill" id="g3-bar"></div></div>
+          <div class="stat-row">
+            <span>Progress: <span class="value" id="g3-percent">0%</span></span>
+            <span>Remaining: <span class="value" id="g3-rem">$0.00</span></span>
+            <span>Months: <span class="value" id="g3-months">–</span></span>
+          </div>
+          <div class="goal-status goal-warn" id="g3-status">
+            Plug in your plans to see your runway.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ---------- Helpers ---------- */
+    const safeNum = (v) => {
+      const n = parseFloat(v);
+      return isNaN(n) ? 0 : n;
+    };
+
+    const fmtMoney0 = (n) =>
+      isFinite(n) ? n.toLocaleString(undefined, {style: "currency", currency: "USD", maximumFractionDigits: 0}) : "$0";
+
+    const fmtMoney2 = (n) =>
+      isFinite(n) ? n.toLocaleString(undefined, {style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2}) : "$0.00";
+
+    const fmtPct = (n) =>
+      isFinite(n) ? (n.toFixed(1).replace(/\.0$/, "") + "%") : "0%";
+
+    /* ---------- Tabs ---------- */
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("panel-" + id).classList.add("active");
+      });
+    });
+
+    /* ---------- Checklist ---------- */
+    const checklistData = [
+      {
+        cat: "Admin & housekeeping",
+        items: [
+          "Download all 2025 bank and credit card statements",
+          "Export or backup your budgeting app or spreadsheet",
+          "Gather all income slips for 2025",
+          "Collect receipts for deductible expenses",
+          "Note any major 2025 life changes that impact money"
+        ]
+      },
+      {
+        cat: "Debt & credit",
+        items: [
+          "List every debt with balance, rate, and minimum payment",
+          "Pull your credit report and review for accuracy",
+          "Identify your highest-interest debt (avalanche target)",
+          "Decide your 2026 monthly extra payment target",
+          "Confirm automatic payments cover all minimums"
+        ]
+      },
+      {
+        cat: "Spending & subscriptions",
+        items: [
+          "Review 2025 spending by category",
+          "Identify 3–5 recurring expenses to reduce or cut",
+          "Audit streaming, app, and software subscriptions",
+          "Cancel at least one low-value subscription",
+          "Decide 2–3 spending boundaries for 2026"
+        ]
+      },
+      {
+        cat: "Savings & goals",
+        items: [
+          "Check your current emergency fund balance",
+          "Decide your ideal emergency fund target",
+          "Review RRSP/TFSA/other contribution levels",
+          "Set your 2026 savings rate goal",
+          "Choose 1 short-term and 1 long-term savings goal"
+        ]
+      },
+      {
+        cat: "Planning & strategy",
+        items: [
+          "Estimate 2026 total income (base + business/side hustle)",
+          "Identify your top 1–2 money priorities for 2026",
+          "Book any professional help you need for tax or planning",
+          "Schedule a mid-year money check-in on your calendar",
+          "Write 1 sentence that defines money success for 2026"
+        ]
+      }
+    ];
+
+    let checklistState = [];
+
+    function renderChecklist() {
+      const container = document.getElementById("checklist-container");
+      container.innerHTML = "";
+      checklistState = [];
+      let idx = 0;
+
+      checklistData.forEach(group => {
+        const cat = document.createElement("div");
+        cat.className = "check-cat";
+        cat.textContent = group.cat;
+        container.appendChild(cat);
+
+        group.items.forEach(text => {
+          const item = document.createElement("div");
+          item.className = "check-item";
+          item.dataset.index = idx;
+
+          const box = document.createElement("div");
+          box.className = "checkbox";
+          box.innerHTML = '<svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5l3 3 6-7" stroke="#020617" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+          const content = document.createElement("div");
+          const title = document.createElement("div");
+          title.className = "check-title";
+          title.textContent = text;
+          const catSmall = document.createElement("div");
+          catSmall.className = "check-cat-small";
+          catSmall.textContent = group.cat;
+
+          content.appendChild(title);
+          content.appendChild(catSmall);
+
+          item.appendChild(box);
+          item.appendChild(content);
+
+          item.addEventListener("click", () => {
+            const i = parseInt(item.dataset.index, 10);
+            checklistState[i] = !checklistState[i];
+            updateChecklistUI();
+          });
+
+          container.appendChild(item);
+          checklistState.push(false);
+          idx++;
+        });
+      });
+
+      updateChecklistUI();
+    }
+
+    function updateChecklistUI() {
+      const total = checklistState.length;
+      const done = checklistState.filter(Boolean).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+
+      document.getElementById("checklist-label").textContent = `${done} of ${total} done`;
+      document.getElementById("checklist-percent").textContent = pct + "%";
+      document.getElementById("checklist-bar").style.width = pct + "%";
+
+      document.querySelectorAll(".check-item").forEach(item => {
+        const i = parseInt(item.dataset.index, 10);
+        const checked = checklistState[i];
+        const box = item.querySelector(".checkbox");
+        const title = item.querySelector(".check-title");
+        if (checked) {
+          item.classList.add("completed");
+          box.classList.add("checked");
+          title.classList.add("strike");
+        } else {
+          item.classList.remove("completed");
+          box.classList.remove("checked");
+          title.classList.remove("strike");
+        }
+      });
+    }
+
+    /* ---------- Debt tracker ---------- */
+    let debts = [];
+
+    function renderDebts() {
+      const tbody = document.getElementById("debt-rows");
+      tbody.innerHTML = "";
+      const sorted = [...debts].sort((a, b) => b.rate - a.rate);
+
+      let totalBal = 0;
+      let totalMin = 0;
+      let wNum = 0;
+
+      sorted.forEach((d, idx) => {
+        const tr = document.createElement("tr");
+
+        const nameTd = document.createElement("td");
+        nameTd.innerHTML = `<div>${d.name || "Unnamed debt"}</div><div class="text-muted">#${idx + 1}</div>`;
+
+        const balTd = document.createElement("td");
+        balTd.className = "text-right";
+        balTd.textContent = fmtMoney2(d.balance);
+
+        const rateTd = document.createElement("td");
+        rateTd.className = "text-right";
+        rateTd.textContent = fmtPct(d.rate);
+
+        const minTd = document.createElement("td");
+        minTd.className = "text-right";
+        minTd.textContent = fmtMoney2(d.min);
+
+        const actTd = document.createElement("td");
+        const btn = document.createElement("button");
+        btn.className = "btn btn-sm btn-outline";
+        btn.textContent = "Remove";
+        btn.addEventListener("click", () => {
+          debts = debts.filter(x => x !== d);
+          renderDebts();
+        });
+        actTd.appendChild(btn);
+
+        tr.appendChild(nameTd);
+        tr.appendChild(balTd);
+        tr.appendChild(rateTd);
+        tr.appendChild(minTd);
+        tr.appendChild(actTd);
+        tbody.appendChild(tr);
+
+        totalBal += d.balance;
+        totalMin += d.min;
+        wNum += d.balance * d.rate;
+      });
+
+      const avgRate = totalBal > 0 ? wNum / totalBal : 0;
+      document.getElementById("debt-total").textContent = fmtMoney0(totalBal);
+      document.getElementById("debt-min-total").textContent = fmtMoney0(totalMin);
+      document.getElementById("debt-avg").textContent = fmtPct(avgRate);
+
+      const pri = document.getElementById("debt-priority");
+      if (!sorted.length) {
+        pri.textContent = "Add at least one debt to see your priority payoff target.";
+      } else {
+        const top = sorted[0];
+        pri.innerHTML =
+          `<span style="font-size:12px;font-weight:600;">${top.name || "Priority debt"}</span><br>` +
+          `<span class="text-muted" style="font-size:11px;">Balance ${fmtMoney2(top.balance)} · Rate ${fmtPct(top.rate)} · Min ${fmtMoney2(top.min)} · <span class="pill-mini" style="border-color:${'rgba(248,113,113,0.9)'};">PRIORITY</span></span>`;
+      }
+    }
+
+    document.getElementById("add-debt").addEventListener("click", () => {
+      const name = document.getElementById("debt-name").value.trim();
+      const bal = safeNum(document.getElementById("debt-balance").value);
+      const rate = safeNum(document.getElementById("debt-rate").value);
+      const min = safeNum(document.getElementById("debt-min").value);
+      if (!name && bal <= 0) return;
+      debts.push({name, balance: bal, rate, min});
+      document.getElementById("debt-name").value = "";
+      document.getElementById("debt-balance").value = "";
+      document.getElementById("debt-rate").value = "";
+      document.getElementById("debt-min").value = "";
+      renderDebts();
+    });
+
+    /* ---------- Budget ---------- */
+    document.getElementById("budget-calc").addEventListener("click", () => {
+      const income = safeNum(document.getElementById("budget-income").value);
+      const catIds = ["cat-housing","cat-transport","cat-food","cat-debt","cat-subs","cat-fun","cat-sinking","cat-other"];
+      let expenses = 0;
+      catIds.forEach(id => expenses += safeNum(document.getElementById(id).value));
+      const net = income - expenses;
+      const savingsRate = income > 0 ? (net / income) * 100 : 0;
+
+      document.getElementById("b-income").textContent = fmtMoney0(income);
+      document.getElementById("b-expenses").textContent = fmtMoney0(expenses);
+      document.getElementById("b-net").textContent = fmtMoney0(net);
+      document.getElementById("b-savings").textContent = fmtPct(savingsRate);
+
+      const bar = document.getElementById("budget-bar");
+      let ratio = 0;
+      if (income > 0) ratio = Math.min(Math.max(net / income, -1), 1);
+      bar.style.width = Math.abs(ratio) * 100 + "%";
+
+      const status = document.getElementById("budget-status");
+      const comment = document.getElementById("budget-comment");
+
+      if (income === 0 && expenses === 0) {
+        status.textContent = "Status: awaiting numbers";
+        bar.style.background = "linear-gradient(90deg,#22c55e,#4ade80,#22d3ee)";
+        comment.textContent = "Enter your income and spending to see where 2025 landed.";
+      } else if (net > 0) {
+        status.textContent = "Status: surplus year";
+        bar.style.background = "linear-gradient(90deg,#22c55e,#84cc16,#22c55e)";
+        comment.textContent = "You spent less than you earned. Consider raising your 2026 savings or investing targets.";
+      } else if (net < 0) {
+        status.textContent = "Status: deficit year";
+        bar.style.background = "linear-gradient(90deg,#f97373,#facc15,#f97373)";
+        comment.textContent = "You spent more than you earned. Use this to adjust spending or income strategy for 2026.";
+      } else {
+        status.textContent = "Status: break-even year";
+        bar.style.background = "linear-gradient(90deg,#38bdf8,#a855f7,#38bdf8)";
+        comment.textContent = "You broke even overall. Even a small savings rate next year will move you forward.";
+      }
+    });
+
+    /* ---------- Subscriptions ---------- */
+    let subs = [];
+
+    function renderSubs() {
+      const tbody = document.getElementById("subs-rows");
+      tbody.innerHTML = "";
+      let monthly = 0;
+      let annual = 0;
+
+      subs.forEach(s => {
+        const tr = document.createElement("tr");
+
+        const nameTd = document.createElement("td");
+        nameTd.innerHTML = `<div>${s.name || "Unnamed"}</div><div class="text-muted">${s.frequency === "monthly" ? "Monthly" : "Yearly"} subscription</div>`;
+
+        const costTd = document.createElement("td");
+        costTd.className = "text-right";
+        costTd.textContent = fmtMoney2(s.cost);
+
+        const freqTd = document.createElement("td");
+        freqTd.textContent = s.frequency === "monthly" ? "Monthly" : "Yearly";
+
+        const dateTd = document.createElement("td");
+        dateTd.textContent = s.renewal || "—";
+
+        const actTd = document.createElement("td");
+        const btn = document.createElement("button");
+        btn.className = "btn btn-sm btn-danger";
+        btn.textContent = "Cancel";
+        btn.addEventListener("click", () => {
+          subs = subs.filter(x => x !== s);
+          renderSubs();
+        });
+        actTd.appendChild(btn);
+
+        tr.appendChild(nameTd);
+        tr.appendChild(costTd);
+        tr.appendChild(freqTd);
+        tr.appendChild(dateTd);
+        tr.appendChild(actTd);
+        tbody.appendChild(tr);
+
+        if (s.frequency === "monthly") {
+          monthly += s.cost;
+          annual += s.cost * 12;
+        } else {
+          annual += s.cost;
+          monthly += s.cost / 12;
+        }
+      });
+
+      document.getElementById("subs-monthly").textContent = fmtMoney2(monthly);
+      document.getElementById("subs-annual").textContent = fmtMoney2(annual);
+      document.getElementById("subs-count").textContent = `${subs.length} active subscriptions`;
+    }
+
+    document.getElementById("add-sub").addEventListener("click", () => {
+      const name = document.getElementById("sub-name").value.trim();
+      const cost = safeNum(document.getElementById("sub-cost").value);
+      const freq = document.getElementById("sub-freq").value;
+      const date = document.getElementById("sub-date").value;
+      if (!name && cost <= 0) return;
+      subs.push({name, cost, frequency: freq, renewal: date});
+      document.getElementById("sub-name").value = "";
+      document.getElementById("sub-cost").value = "";
+      document.getElementById("sub-date").value = "";
+      renderSubs();
+    });
+
+    /* ---------- Goals ---------- */
+    function updateGoal(config) {
+      const target = safeNum(document.getElementById(config.target).value);
+      const current = safeNum(document.getElementById(config.current).value);
+      const monthly = safeNum(document.getElementById(config.monthly).value);
+
+      const remaining = Math.max(target - current, 0);
+      const pct = target > 0 ? (current / target) * 100 : 0;
+      const months = monthly > 0 ? Math.ceil(remaining / monthly) : null;
+
+      document.getElementById(config.percent).textContent = fmtPct(pct);
+      document.getElementById(config.rem).textContent = fmtMoney2(remaining);
+      document.getElementById(config.monthsOut).textContent = months === null ? "–" : months;
+
+      const bar = document.getElementById(config.bar);
+      bar.style.width = Math.max(0, Math.min(100, pct)) + "%";
+
+      const statusEl = document.getElementById(config.status);
+      if (target <= 0) {
+        statusEl.textContent = "Set a clear target amount to unlock this goal.";
+        statusEl.className = "goal-status goal-warn";
+      } else if (current >= target) {
+        statusEl.textContent = "Goal achieved! Time to set your next milestone.";
+        statusEl.className = "goal-status goal-done";
+      } else if (monthly <= 0) {
+        statusEl.textContent = "Add a monthly amount to see your timeline.";
+        statusEl.className = "goal-status goal-warn";
+      } else {
+        statusEl.textContent = months === 1
+          ? "Stay consistent—about 1 month to go."
+          : `Stay consistent—about ${months} months to go.`;
+        statusEl.className = "goal-status goal-ok";
+      }
+    }
+
+    const goalConfigs = [
+      {
+        target: "g1-target",
+        current: "g1-current",
+        monthly: "g1-monthly",
+        percent: "g1-percent",
+        rem: "g1-rem",
+        monthsOut: "g1-months",
+        bar: "g1-bar",
+        status: "g1-status"
+      },
+      {
+        target: "g2-target",
+        current: "g2-current",
+        monthly: "g2-monthly",
+        percent: "g2-percent",
+        rem: "g2-rem",
+        monthsOut: "g2-months",
+        bar: "g2-bar",
+        status: "g2-status"
+      },
+      {
+        target: "g3-target",
+        current: "g3-current",
+        monthly: "g3-monthly",
+        percent: "g3-percent",
+        rem: "g3-rem",
+        monthsOut: "g3-months",
+        bar: "g3-bar",
+        status: "g3-status"
+      }
+    ];
+
+    goalConfigs.forEach(cfg => {
+      ["target","current","monthly"].forEach(key => {
+        document.getElementById(cfg[key]).addEventListener("input", () => updateGoal(cfg));
+      });
+      updateGoal(cfg);
+    });
+
+    /* ---------- Initial render ---------- */
+    renderChecklist();
+    renderDebts();
+    renderSubs();
+  </script>
+</body>
+</html>
